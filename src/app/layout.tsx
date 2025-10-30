@@ -12,8 +12,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body>{children}</body>
+    <html lang="pt-br">
+      <body className="text-3xl bg-zinc-900 text-zinc-100 font-sans">
+        {children}
+      </body>
     </html>
   );
 }
